@@ -1,4 +1,4 @@
-FROM ghcr.io/paperless-ngx/paperless-ngx:3.5.1
+FROM ghcr.io/paperless-ngx/paperless-ngx:3.6.0
 
 RUN apt-get update \
   && apt-get install -y --no-install-recommends \
